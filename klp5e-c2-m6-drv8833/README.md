@@ -90,7 +90,7 @@ holds a record sheet (`record-sheet.md`) and the lecture's slide deck (`slides.h
 
 ## Reference pages
 
-Three pages in this folder carry the reasoning that the lectures summarise:
+Four pages in this folder carry the reasoning that the lectures summarise:
 
 1. [`calculator-card.md`](calculator-card.md): the Calculator Tools results from lecture 6.2 and
    the net class value each one leads to.
@@ -98,3 +98,5 @@ Three pages in this folder carry the reasoning that the lectures summarise:
    shows it, and the reasoning behind each value the datasheet leaves to you.
 3. [`WHY_WITHOUT_SENSE.md`](WHY_WITHOUT_SENSE.md): why the `without-sense` build of Module 8 can
    replace the sense resistors with `0R`, with the datasheet's lines and page numbers.
+4. [`finish-and-stencil.md`](finish-and-stencil.md): the finish and the stencil from lecture 9.3,
+   with the paste coverage and stencil ratios worked out, and why six of `U1`'s holes are open.
